@@ -1,0 +1,20 @@
+{
+  "name": "plain-chinese-writing",
+  "interface": {
+    "displayName": "中文写作"
+  },
+  "plugins": [
+    {
+      "name": "plain-chinese",
+      "source": {
+        "source": "local",
+        "path": "./plugins/plain-chinese"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    }
+  ]
+}
