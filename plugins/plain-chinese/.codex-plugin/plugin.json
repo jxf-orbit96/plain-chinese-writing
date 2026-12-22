@@ -1,0 +1,12 @@
+{
+  "name": "plain-chinese",
+  "version": "1.0.0",
+  "description": "自然中文写作与学术审校",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "说人话",
+    "shortDescription": "删掉套话，写清事实、判断和依据。",
+    "category": "Writing"
+  }
+}
